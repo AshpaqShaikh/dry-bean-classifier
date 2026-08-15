@@ -4,7 +4,7 @@ BITS Pilani WILP — M.Tech (AIML/DSE), Machine Learning, Assignment 2.
 End-to-end classification pipeline (5 models trained → evaluated → deployed as an
 interactive Streamlit app).
 
-- **Live Streamlit App:** https://dry-bean-classifier-eqmzdnmuvvmnsfnswtkgjb.streamlit.app
+- **Live Streamlit App:** https://dry-bean-species-ml.streamlit.app
 - **GitHub Repository:** https://github.com/AshpaqShaikh/dry-bean-classifier
 
 ---
